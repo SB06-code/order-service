@@ -1,0 +1,12 @@
+###
+GET http://localhost:8080/mock-inventory/check/905
+
+
+###
+POST http://localhost:8080/orders
+Content-Type: application/json
+
+{
+    "productId": 999,
+    "quantity": 1
+}
